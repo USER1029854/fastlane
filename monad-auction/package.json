@@ -1,0 +1,13 @@
+{
+  "name": "monad-auction",
+  "version": "1.0.0",
+  "repository": "https://github.com/FastLane-Labs/monad-auction",
+  "author": "FastLane Labs",
+  "license": "BUSL-1.1",
+  "scripts": {
+    "deploy-testnet": "source .env && IS_TESTNET=true forge script script/deploy_fastlaneAuctionHandler.s.sol:DeployFastLaneAuctionHandlerScript --rpc-url $MONAD_TESTNET_RPC_URL --legacy --broadcast --delay 30 --private-key $DEPLOYER_PRIVATE_KEY",
+    "deploy-testnet-ledger": "source .env && IS_TESTNET=true forge script script/deploy_fastlaneAuctionHandler.s.sol:DeployFastLaneAuctionHandlerScript --rpc-url $MONAD_TESTNET_RPC_URL --legacy --broadcast --delay 30 --sender $DEPLOYER_LEDGER --ledger",
+    "deploy-mainnet": "source .env && IS_TESTNET=false forge script script/deploy_fastlaneAuctionHandler.s.sol:DeployFastLaneAuctionHandlerScript --rpc-url $MONAD_MAINNET_RPC_URL --legacy --broadcast --delay 30 --private-key $DEPLOYER_PRIVATE_KEY",
+    "deploy-mainnet-ledger": "source .env && IS_TESTNET=false forge script script/deploy_fastlaneAuctionHandler.s.sol:DeployFastLaneAuctionHandlerScript --rpc-url $MONAD_MAINNET_RPC_URL --legacy --broadcast --delay 30 --sender $DEPLOYER_LEDGER --ledger"
+  }
+}

@@ -1,0 +1,38 @@
+{
+    "locked": {
+        "type_string": "uint256",
+        "slot": 0,
+        "size": 256,
+        "offset": 0
+    },
+    "validatorsDataMap": {
+        "type_string": "mapping(address => ValidatorData)",
+        "slot": 1,
+        "size": 256,
+        "offset": 0
+    },
+    "payeeMap": {
+        "type_string": "mapping(address => address)",
+        "slot": 2,
+        "size": 256,
+        "offset": 0
+    },
+    "validatorsBalanceMap": {
+        "type_string": "mapping(address => uint256)",
+        "slot": 3,
+        "size": 256,
+        "offset": 0
+    },
+    "fulfilledAuctionsMap": {
+        "type_string": "mapping(bytes32 => uint256)",
+        "slot": 4,
+        "size": 256,
+        "offset": 0
+    },
+    "validatorsTotal": {
+        "type_string": "uint256",
+        "slot": 5,
+        "size": 256,
+        "offset": 0
+    }
+}
